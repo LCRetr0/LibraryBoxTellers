@@ -2,57 +2,93 @@ package LibraryBoxTellers.LCRetr0.Client;
 
 import LibraryBoxTellers.LCRetr0.DTO.LivroDTO;
 import LibraryBoxTellers.LCRetr0.Service.ConsumoApi;
-import LibraryBoxTellers.LCRetr0.repository.LivroRepository;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.stereotype.Service;
 
+import java.net.URLEncoder;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-// Api googles Books
 @Service
 public class ChamadaDeApi {
 
-    private final ObjectMapper mapper = new ObjectMapper();
     private static final Logger logger = Logger.getLogger(ChamadaDeApi.class.getName());
+    private static final String OPEN_LIBRARY_URL = "https://openlibrary.org/search.json";
+    private static final String FIELDS = "key,title,author_name,first_publish_year,isbn,cover_i,subject";
+
+    private final ObjectMapper mapper = new ObjectMapper();
     private final ConsumoApi consumoApi;
-    private static final Logger LOGGER = Logger.getLogger(ChamadaDeApi.class.getName());
-    private final String ENDERECO =  "https://www.googleapis.com/books/v1/volumes?q=";
-//    private final LivroRepository repositorio;
 
     public ChamadaDeApi(ConsumoApi consumoApi) {
         this.consumoApi = consumoApi;
     }
+
     public List<LivroDTO> buscarLivrosDaApiExterna(String termo) {
         try {
-            logger.log(Level.INFO,"Buscando na API externa para o termo: " + termo + "&key=AIzaSyAH2OpV6QQr2NayU3Pbit-yR1WpoYu42UM");
+            String termoCodificado = URLEncoder.encode(termo.trim(), StandardCharsets.UTF_8);
+            String url = OPEN_LIBRARY_URL + "?q=" + termoCodificado + "&fields=" + FIELDS;
 
-            String json = consumoApi.obterDasdos(ENDERECO+termo.replace(" ", "+"));
+            logger.log(Level.INFO, "Buscando no Open Library: {0}", url);
 
+            String json = consumoApi.obterDasdos(url);
             JsonNode rootNode = mapper.readTree(json);
-            JsonNode itemsNode = rootNode.get("items");
+            JsonNode docsNode = rootNode.path("docs");
 
             List<LivroDTO> livros = new ArrayList<>();
-            if(itemsNode != null && itemsNode.isArray()) {
-                for(JsonNode item : itemsNode) {
-                    LivroDTO livro = mapper.treeToValue(item, LivroDTO.class);
-                    System.out.println(">>> TERMO DE BUSCADO: " + livro);
+            if (docsNode.isArray()) {
+                for (JsonNode doc : docsNode) {
+                    LivroDTO livro = mapearDocParaDTO(doc);
                     livros.add(livro);
                 }
             }
 
-            logger.log(Level.INFO, "Livros buscados com sucesso da API externa!");
-
-
+            logger.log(Level.INFO, "Total de livros encontrados no Open Library: {0}", livros.size());
             return livros;
 
         } catch (Exception e) {
-            logger.log(Level.SEVERE, "Erro ao chamar a API: " + e.getMessage(), e);
+            logger.log(Level.SEVERE, "Erro ao chamar a API do Open Library: " + e.getMessage(), e);
             return List.of();
         }
+    }
+
+    private LivroDTO mapearDocParaDTO(JsonNode doc) {
+        String key = doc.path("key").asText(null);
+        String titulo = doc.path("title").asText("Título não informado");
+
+        Integer anoPublicacao = doc.path("first_publish_year").isInt()
+                ? doc.path("first_publish_year").asInt()
+                : null;
+
+        List<String> autores = extrairListaStrings(doc.path("author_name"));
+        List<String> isbns = extrairListaStrings(doc.path("isbn"));
+        List<String> assuntos = extrairListaStrings(doc.path("subject"));
+
+        Integer coverId = doc.path("cover_i").isInt()
+                ? doc.path("cover_i").asInt()
+                : null;
+
+        String urlCapa = (coverId != null)
+                ? "https://covers.openlibrary.org/b/id/" + coverId + "-M.jpg"
+                : null;
+
+        // Ajuste os argumentos conforme o construtor ou setters do seu LivroDTO
+        return new LivroDTO(key, titulo, autores, anoPublicacao, isbns, assuntos, urlCapa);
+    }
+
+    private List<String> extrairListaStrings(JsonNode arrayNode) {
+        List<String> valores = new ArrayList<>();
+        if (arrayNode.isArray()) {
+            for (JsonNode item : arrayNode) {
+                if (!item.isNull() && !item.asText().isBlank()) {
+                    valores.add(item.asText());
+                }
+            }
+        }
+        return valores;
     }
 }
 
