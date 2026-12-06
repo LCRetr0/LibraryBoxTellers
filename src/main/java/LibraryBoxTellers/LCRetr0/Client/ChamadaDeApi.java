@@ -74,8 +74,6 @@ public class ChamadaDeApi {
         String urlCapa = (coverId != null)
                 ? "https://covers.openlibrary.org/b/id/" + coverId + "-M.jpg"
                 : null;
-
-        // Ajuste os argumentos conforme o construtor ou setters do seu LivroDTO
         return new LivroDTO(key, titulo, autores, anoPublicacao, isbns, assuntos, urlCapa);
     }
 

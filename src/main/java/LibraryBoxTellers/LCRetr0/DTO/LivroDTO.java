@@ -1,18 +1,46 @@
 package LibraryBoxTellers.LCRetr0.DTO;
 
-import LibraryBoxTellers.LCRetr0.Model.Livro;
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-import com.fasterxml.jackson.annotation.JsonProperty;
+import LibraryBoxTellers.LCRetr0.Model.Livro; // Ajuste o pacote da sua entidade se necessário
+import java.util.List;
 
 public class LivroDTO {
+
+        private String key;
         private String titulo;
         private String autor;
+        private List<String> autores;
         private String editora;
         private String ano;
+        private List<String> isbns;
+        private List<String> assuntos;
+        private String urlCapa;
 
-        //Construitor vazio
+        // Construtor vazio
         public LivroDTO() {}
 
+        // Construtor usado pela nova ChamadaDeApi (Open Library)
+        public LivroDTO(String titulo, List<String> autores, Integer anoPublicacao) {
+                this.titulo = titulo;
+                this.autores = autores;
+                this.autor = (autores != null && !autores.isEmpty())
+                        ? autores.get(0)
+                        : "Autor Desconhecido";
+                this.ano = (anoPublicacao != null)
+                        ? anoPublicacao.toString()
+                        : null;
+        }
+
+        // Construtor completo (caso queira aproveitar todos os dados extraídos em mapearDocParaDTO)
+        public LivroDTO(String key, String titulo, List<String> autores, Integer anoPublicacao,
+                        List<String> isbns, List<String> assuntos, String urlCapa) {
+                this(titulo, autores, anoPublicacao);
+                this.key = key;
+                this.isbns = isbns;
+                this.assuntos = assuntos;
+                this.urlCapa = urlCapa;
+        }
+
+        // Construtor a partir da entidade Livro (mantido para compatibilidade com o banco)
         public LivroDTO(Livro livro) {
                 this.titulo = livro.getTitulo();
                 this.autor = livro.getAutor();
@@ -20,49 +48,34 @@ public class LivroDTO {
                 this.ano = livro.getAnoPublicacao() != null ? livro.getAnoPublicacao().toString() : null;
         }
 
-        @JsonProperty("volumeInfo")
-        private void unpackNested(java.util.Map<String, Object> volumeInfo) {
-                this.titulo = (String) volumeInfo.get("titulo");
+        // Getters e Setters
+        public String getKey() { return key; }
+        public void setKey(String key) { this.key = key; }
 
-                //Os autores do google
-                @SuppressWarnings("unchecked")
-                java.util.List<String> authors = (java.util.List<String>) volumeInfo.get("authors");
-                if(authors != null && !authors.isEmpty()) {
-                        this.autor = authors.get(0);
-                } else  {
-                        this.autor = "Autor Desconhecido";
-                }
+        public String getTitulo() { return titulo; }
+        public void setTitulo(String titulo) { this.titulo = titulo; }
 
-                this.editora = (String) volumeInfo.get("publisher");
+        public String getAutor() { return autor; }
+        public void setAutor(String autor) { this.autor = autor; }
 
-                String publishedDate = (String) volumeInfo.get("publishedDate");
-                if(publishedDate != null && publishedDate.length() >= 4) {
-                        this.ano = publishedDate.substring(0, 4);
-                }else   {
-                        this.ano = publishedDate;
-                }
-        }
+        public List<String> getAutores() { return autores; }
+        public void setAutores(List<String> autores) { this.autores = autores; }
 
-        public String getTitulo() {
-            return titulo;
-        }
-        public void setTitulo(String titulo) {this.titulo = titulo;}
+        public String getEditora() { return editora; }
+        public void setEditora(String editora) { this.editora = editora; }
 
-        public String getAutor() {return autor;}
-        public void setAutor(String autor) {this.autor = autor;}
+        public String getAno() { return ano; }
+        public void setAno(String ano) { this.ano = ano; }
 
-        public String getEditora() {return editora;}
-        public void setEditora(String editora) {this.editora = editora;}
+        public List<String> getIsbns() { return isbns; }
+        public void setIsbns(List<String> isbns) { this.isbns = isbns; }
 
-        public String getAno() {return ano;}
-        public void setAno(String ano) {this.ano = ano;}
+        public List<String> getAssuntos() { return assuntos; }
+        public void setAssuntos(List<String> assuntos) { this.assuntos = assuntos; }
+
+        public String getUrlCapa() { return urlCapa; }
+        public void setUrlCapa(String urlCapa) { this.urlCapa = urlCapa; }
 }
-
-
-
-
-
-
 
 
 //package LibraryBoxTellers.LCRetr0.DTO;
