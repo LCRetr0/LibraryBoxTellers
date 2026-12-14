@@ -9,11 +9,11 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 
 
-@Component // Para transformar a classe em um component gerido pelo Spring
+@Component // Para transformar a classe em um component gerado pelo Spring
 public class ConsumoApi {
 
     //  Realiza o consumo de API e retorna a String JSON
-    public String obterDasdos(String endereco) {
+    public String obterDados(String endereco) {
 
         HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()

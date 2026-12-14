@@ -14,6 +14,7 @@ public class LivroDTO {
         private List<String> isbns;
         private List<String> assuntos;
         private String urlCapa;
+        private Double mediaAvaliacao;
 
         // Construtor vazio
         public LivroDTO() {}
@@ -75,6 +76,37 @@ public class LivroDTO {
 
         public String getUrlCapa() { return urlCapa; }
         public void setUrlCapa(String urlCapa) { this.urlCapa = urlCapa; }
+
+        public Double getMediaAvaliacao() { return mediaAvaliacao; }
+        public void setMediaAvaliacao(Double mediaAvaliacao) { this.mediaAvaliacao = mediaAvaliacao; }
+
+        public String getAutoresFormatados() {
+                if (autores != null && !autores.isEmpty()) {
+                        return String.join(", ", autores);
+                }
+                return autor != null ? autor : "Autor Desconhecido";
+        }
+
+        public String getPrimeiroIsbn() {
+                if (isbns != null && !isbns.isEmpty()) {
+                        return isbns.get(0);
+                }
+                return "Não informado";
+        }
+
+        public String getAssuntosFormatados() {
+                if (assuntos != null && !assuntos.isEmpty()) {
+                        return String.join(", ", assuntos.subList(0, Math.min(5, assuntos.size())));
+                }
+                return "Não informado";
+        }
+
+        public String getMediaFormatada() {
+                if (mediaAvaliacao == null || mediaAvaliacao == 0.0) {
+                        return "Sem notas";
+                }
+                return String.format("⭐ %.1f", mediaAvaliacao);
+        }
 }
 
 

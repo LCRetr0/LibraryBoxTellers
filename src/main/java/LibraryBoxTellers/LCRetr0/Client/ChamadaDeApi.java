@@ -2,6 +2,8 @@ package LibraryBoxTellers.LCRetr0.Client;
 
 import LibraryBoxTellers.LCRetr0.DTO.LivroDTO;
 import LibraryBoxTellers.LCRetr0.Service.ConsumoApi;
+import LibraryBoxTellers.LCRetr0.repository.AvaliacaoRepository;
+import LibraryBoxTellers.LCRetr0.Model.Avaliacao;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.stereotype.Service;
@@ -22,9 +24,10 @@ public class ChamadaDeApi {
 
     private final ObjectMapper mapper = new ObjectMapper();
     private final ConsumoApi consumoApi;
-
-    public ChamadaDeApi(ConsumoApi consumoApi) {
+    private final AvaliacaoRepository avaliacaoRepository;
+    public ChamadaDeApi(ConsumoApi consumoApi, AvaliacaoRepository avaliacaoRepository) {
         this.consumoApi = consumoApi;
+        this.avaliacaoRepository = avaliacaoRepository;
     }
 
     public List<LivroDTO> buscarLivrosDaApiExterna(String termo) {
@@ -34,7 +37,7 @@ public class ChamadaDeApi {
 
             logger.log(Level.INFO, "Buscando no Open Library: {0}", url);
 
-            String json = consumoApi.obterDasdos(url);
+            String json = consumoApi.obterDados(url);
             JsonNode rootNode = mapper.readTree(json);
             JsonNode docsNode = rootNode.path("docs");
 
@@ -43,6 +46,12 @@ public class ChamadaDeApi {
                 for (JsonNode doc : docsNode) {
                     LivroDTO livro = mapearDocParaDTO(doc);
                     livros.add(livro);
+                }
+            }
+            for (LivroDTO livro : livros) {
+                if (livro.getKey() != null) {
+                    Double media = avaliacaoRepository.calcularMediaPorLivroKey(livro.getKey());
+                    livro.setMediaAvaliacao(media);
                 }
             }
 

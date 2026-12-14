@@ -44,33 +44,175 @@
                 <tr>
                     <th>Título</th>
                     <th>Autor</th>
-                    <th>Editora</th>
                     <th>Ano</th>
+                    <th>Avaliação</th>
                     <th>Ações</th>
                 </tr>
                 </thead>
-                <tbody id="booksTableBody">
-                <!-- Linhas geradas dinamicamente pelo Thymeleaf -->
+                <tbody>
                 <tr th:each="livro : ${livros}">
-                    <td th:text="${livro.titulo}">Título padrão</td>
-                    <td th:text="${livro.autor}">Autor padrão</td>
-                    <td th:text="${livro.editora}">Editora padrão</td>
-                    <td th:text="${livro.ano}">Ano padrão</td>
+                    <td th:text="${livro.titulo}">Título</td>
+                    <td th:text="${livro.autor}">Autor</td>
+                    <td th:text="${livro.ano}">Ano</td>
+                    <td th:text="${livro.mediaFormatada}">Sem notas</td>
+                    <td th:text="${livro.mediaFormatada}" style="white-space: nowrap;">Sem notas</td>
                     <td>
-                        <button type="button">Detalhes</button>
-                    </td>
-                </tr>
+                        <div style="display: flex; gap: 8px; align-items: center;">
+                            <button type="button"
+                                    class="btn-acao"
+                                    th:data-key="${livro.key}"
+                                    th:data-titulo="${livro.titulo}"
+                                    th:data-autores="${livro.autoresFormatados}"
+                                    th:data-ano="${livro.ano}"
+                                    th:data-capa="${livro.urlCapa}"
+                                    th:data-isbn="${livro.primeiroIsbn}"
+                                    th:data-assuntos="${livro.assuntosFormatados}"
+                                    onclick="abrirDetalhes(this)">
+                                Detalhes
+                            </button>
 
-                <!-- Mensagem de segurança caso a lista esteja vazia -->
-                <tr th:if="${#lists.isEmpty(livros)}">
-                    <td colspan="5" style="text-align: center;">Nenhum livro encontrado.</td>
+                            <button type="button"
+                                    class="btn-acao btn-avaliar"
+                                    th:data-key="${livro.key}"
+                                    th:data-titulo="${livro.titulo}"
+                                    onclick="abrirModalAvaliacao(this)">
+                                Avaliar
+                            </button>
+                        </div>
+                    </td>
                 </tr>
                 </tbody>
             </table>
         </div>
     </section>
 </div>
+<!-- MODAL DE DETALHES (COM AVALIAÇÕES RECENTES) -->
+<dialog id="modalDetalhes" style="position: fixed; inset: 0; margin: auto; border: 1px solid #2d333b; border-radius: 10px; padding: 24px; max-width: 540px; width: 90%; background-color: #161b22; color: #e6edf3;">
+    <div style="display: flex; gap: 20px;">
+        <img id="detalheCapa" src="" alt="Capa" style="width: 120px; border-radius: 6px; display: none;" />
+        <div>
+            <h3 id="detalheTitulo" style="margin-top: 0;"></h3>
+            <p><strong>Autores:</strong> <span id="detalheAutores"></span></p>
+            <p><strong>Ano:</strong> <span id="detalheAno"></span></p>
+            <p><strong>ISBN:</strong> <span id="detalheIsbn"></span></p>
+            <p><strong>Assuntos:</strong> <span id="detalheAssuntos"></span></p>
+        </div>
+    </div>
 
+    <hr style="border-color: #30363d; margin: 16px 0;" />
+    <h4>Avaliações dos Leitores</h4>
+    <div id="listaAvaliacoes" style="max-height: 150px; overflow-y: auto; font-size: 0.9rem;">
+        <p style="color: #8b949e;">Carregando avaliações...</p>
+    </div>
+
+    <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px;">
+        <a id="btnLerLivro" href="#" target="_blank" style="background: #00e65b; color: #000; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: bold;">📖 Ler Livro</a>
+        <button type="button" onclick="document.getElementById('modalDetalhes').close()" style="background: #30363d; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer;">Fechar</button>
+    </div>
+</dialog>
+
+<!-- MODAL PARA ENVIAR AVALIAÇÃO -->
+<dialog id="modalAvaliar" style="position: fixed; inset: 0; margin: auto; border: 1px solid #2d333b; border-radius: 10px; padding: 24px; max-width: 420px; width: 90%; background-color: #161b22; color: #e6edf3;">
+    <h3 style="margin-top: 0;">Avaliar: <span id="avaliarTituloLivro"></span></h3>
+    <form id="formAvaliacao" onsubmit="enviarAvaliacao(event)">
+        <input type="hidden" id="avaliarLivroKey" />
+
+        <label style="display: block; margin-top: 10px;">Seu Nome:</label>
+        <input type="text" id="avaliarUsuario" required style="width: 100%; padding: 8px; margin-top: 4px; background: #0d1117; color: #fff; border: 1px solid #30363d; border-radius: 4px;" />
+
+        <label style="display: block; margin-top: 10px;">Nota (1 a 5):</label>
+        <select id="avaliarNota" style="width: 100%; padding: 8px; margin-top: 4px; background: #0d1117; color: #fff; border: 1px solid #30363d; border-radius: 4px;">
+            <option value="5">⭐⭐⭐⭐⭐ (5 - Excelente)</option>
+            <option value="4">⭐⭐⭐⭐ (4 - Muito bom)</option>
+            <option value="3">⭐⭐⭐ (3 - Bom)</option>
+            <option value="2">⭐⭐ (2 - Regular)</option>
+            <option value="1">⭐ (1 - Ruim)</option>
+        </select>
+
+        <label style="display: block; margin-top: 10px;">Comentário:</label>
+        <textarea id="avaliarComentario" rows="3" required style="width: 100%; padding: 8px; margin-top: 4px; background: #0d1117; color: #fff; border: 1px solid #30363d; border-radius: 4px;"></textarea>
+
+        <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px;">
+            <button type="button" onclick="document.getElementById('modalAvaliar').close()" style="background: #30363d; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer;">Cancelar</button>
+            <button type="submit" style="background: #00e65b; color: #000; border: none; padding: 8px 16px; border-radius: 6px; font-weight: bold; cursor: pointer;">Enviar Avaliação</button>
+        </div>
+    </form>
+</dialog>
+
+<script>
+    async function abrirDetalhes(botao) {
+        const key = botao.dataset.key;
+        document.getElementById('detalheTitulo').textContent = botao.dataset.titulo || 'Sem título';
+        document.getElementById('detalheAutores').textContent = botao.dataset.autores || 'Desconhecido';
+        document.getElementById('detalheAno').textContent = botao.dataset.ano || 'Não informado';
+        document.getElementById('detalheIsbn').textContent = botao.dataset.isbn || 'Não informado';
+        document.getElementById('detalheAssuntos').textContent = botao.dataset.assuntos || '-';
+
+        const img = document.getElementById('detalheCapa');
+        if (botao.dataset.capa) {
+            img.src = botao.dataset.capa;
+            img.style.display = 'block';
+        } else {
+            img.style.display = 'none';
+        }
+
+        const btnLer = document.getElementById('btnLerLivro');
+        btnLer.href = key ? 'https://openlibrary.org' + key : '#';
+        btnLer.style.display = key ? 'inline-block' : 'none';
+
+        const containerAvaliacoes = document.getElementById('listaAvaliacoes');
+        containerAvaliacoes.innerHTML = '<p style="color: #8b949e;">Carregando avaliações...</p>';
+        document.getElementById('modalDetalhes').showModal();
+
+        if (key) {
+            const resp = await fetch('/avaliacoes?key=' + encodeURIComponent(key));
+            const avaliacoes = await resp.json();
+
+            if (avaliacoes.length === 0) {
+                containerAvaliacoes.innerHTML = '<p style="color: #8b949e;">Nenhuma avaliação ainda. Seja o primeiro!</p>';
+            } else {
+                containerAvaliacoes.innerHTML = avaliacoes.map(av => `
+                    <div style="border-bottom: 1px solid #30363d; padding: 8px 0;">
+                        <strong>${av.nomeUsuario}</strong> — <span>${'⭐'.repeat(av.nota)}</span>
+                        <p style="margin: 4px 0 0 0; color: #c9d1d9;">${av.comentario}</p>
+                    </div>
+                `).join('');
+            }
+        }
+    }
+
+    function abrirModalAvaliacao(botao) {
+        document.getElementById('formAvaliacao').reset();
+        document.getElementById('avaliarLivroKey').value = botao.dataset.key || '';
+        document.getElementById('avaliarTituloLivro').textContent = botao.dataset.titulo || '';
+        document.getElementById('modalAvaliar').showModal();
+    }
+
+    async function enviarAvaliacao(event) {
+        event.preventDefault();
+        const payload = {
+            livroKey: document.getElementById('avaliarLivroKey').value,
+            tituloLivro: document.getElementById('avaliarTituloLivro').textContent,
+            nomeUsuario: document.getElementById('avaliarUsuario').value,
+            nota: parseInt(document.getElementById('avaliarNota').value),
+            comentario: document.getElementById('avaliarComentario').value
+        };
+
+        const resp = await fetch('/avaliacoes', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        if (resp.ok) {
+            document.getElementById('modalAvaliar').close();
+            alert('Avaliação enviada com sucesso!');
+            window.location.reload(); // Atualiza a média na tabela
+        } else {
+            alert('Erro ao salvar avaliação.');
+        }
+    }
+</script>
 
 </body>
 </html>
