@@ -57,4 +57,5 @@ public ResponseEntity<Avaliacao> salvarAvaliacao(@RequestBody Avaliacao novaAval
 public List<Avaliacao> listarAvaliacoes(@RequestParam String key) {
     return avaliacaoRepository.findTop5ByLivroKeyOrderByDataAvaliacaoDesc(key);
 }
+
 }

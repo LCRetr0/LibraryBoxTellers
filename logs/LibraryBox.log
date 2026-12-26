@@ -1,0 +1,291 @@
+dez. 26, 2026 10:43:31 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 10:43:31 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Tomcat]
+dez. 26, 2026 10:43:31 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/11.0.24]
+dez. 26, 2026 10:44:14 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 10:45:11 AM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
+dez. 26, 2026 10:55:13 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 10:55:13 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Tomcat]
+dez. 26, 2026 10:55:13 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/11.0.24]
+dez. 26, 2026 10:55:43 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 10:55:53 AM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
+dez. 26, 2026 10:56:37 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=harry+potter&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 10:56:45 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 100
+dez. 26, 2026 10:59:05 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=harry+potter&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 10:59:08 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 100
+dez. 26, 2026 11:00:48 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=c%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 11:00:51 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 8
+dez. 26, 2026 11:01:49 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=c%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 11:01:51 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 8
+dez. 26, 2026 11:04:49 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 11:04:49 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Tomcat]
+dez. 26, 2026 11:04:49 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/11.0.24]
+dez. 26, 2026 11:05:12 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 11:09:23 AM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
+dez. 26, 2026 11:09:25 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 11:09:28 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 8
+dez. 26, 2026 11:13:47 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 11:13:51 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 8
+dez. 26, 2026 11:24:13 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 11:24:13 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Tomcat]
+dez. 26, 2026 11:24:13 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/11.0.24]
+dez. 26, 2026 11:24:44 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 11:25:11 AM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
+dez. 26, 2026 11:25:13 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 11:25:18 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 8
+dez. 26, 2026 11:25:20 AM org.apache.catalina.core.StandardWrapperValve invoke
+SEVERE: Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.thymeleaf.exceptions.TemplateProcessingException: Exception evaluating SpringEL expression: "livro.capaUrl" (template: "index" - line 21, col 19)] with root cause
+org.springframework.expression.spel.SpelEvaluationException: EL1007E: Property or field 'capaUrl' cannot be found on null
+	at org.springframework.expression.spel.ast.PropertyOrFieldReference.readProperty(PropertyOrFieldReference.java:277)
+	at org.springframework.expression.spel.ast.PropertyOrFieldReference.getValueInternal(PropertyOrFieldReference.java:123)
+	at org.springframework.expression.spel.ast.PropertyOrFieldReference$AccessorValueRef.getValue(PropertyOrFieldReference.java:432)
+	at org.springframework.expression.spel.ast.CompoundExpression.getValueInternal(CompoundExpression.java:97)
+	at org.springframework.expression.spel.ast.SpelNodeImpl.getValue(SpelNodeImpl.java:114)
+	at org.springframework.expression.spel.standard.SpelExpression.getValue(SpelExpression.java:340)
+	at org.thymeleaf.spring6.expression.SPELVariableExpressionEvaluator.evaluate(SPELVariableExpressionEvaluator.java:275)
+	at org.thymeleaf.standard.expression.VariableExpression.executeVariableExpression(VariableExpression.java:166)
+	at org.thymeleaf.standard.expression.SimpleExpression.executeSimple(SimpleExpression.java:66)
+	at org.thymeleaf.standard.expression.Expression.execute(Expression.java:109)
+	at org.thymeleaf.standard.expression.Expression.execute(Expression.java:138)
+	at org.thymeleaf.standard.processor.AbstractStandardExpressionAttributeTagProcessor.doProcess(AbstractStandardExpressionAttributeTagProcessor.java:144)
+	at org.thymeleaf.processor.element.AbstractAttributeTagProcessor.doProcess(AbstractAttributeTagProcessor.java:74)
+	at org.thymeleaf.processor.element.AbstractElementTagProcessor.process(AbstractElementTagProcessor.java:95)
+	at org.thymeleaf.util.ProcessorConfigurationUtils$ElementTagProcessorWrapper.process(ProcessorConfigurationUtils.java:633)
+	at org.thymeleaf.engine.ProcessorTemplateHandler.handleOpenElement(ProcessorTemplateHandler.java:1314)
+	at org.thymeleaf.engine.OpenElementTag.beHandled(OpenElementTag.java:205)
+	at org.thymeleaf.engine.TemplateModel.process(TemplateModel.java:136)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:661)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:374)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:193)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1305)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1042)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:980)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:535)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:406)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1307)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2036)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:949)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+dez. 26, 2026 11:30:31 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 11:30:31 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Tomcat]
+dez. 26, 2026 11:30:31 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/11.0.24]
+dez. 26, 2026 11:31:32 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-8080"]
+dez. 26, 2026 11:31:46 AM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
+dez. 26, 2026 11:31:56 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Buscando no Open Library: https://openlibrary.org/search.json?q=c%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+dez. 26, 2026 11:32:00 AM LibraryBoxTellers.LCRetr0.Client.ChamadaDeApi buscarLivrosDaApiExterna
+INFO: Total de livros encontrados no Open Library: 8
+2026-12-26T12:02:59.476-03:00  INFO 10152 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : Starting LcRetr0Application using Java 25.0.1 with PID 10152 (C:\Users\lucas\OneDrive\Área de Trabalho\Programação\LibraryBoxTellers\target\classes started by lucas in C:\Users\lucas\OneDrive\Área de Trabalho\Programação\LibraryBoxTellers)
+2026-12-26T12:02:59.505-03:00  INFO 10152 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T12:03:03.637-03:00  INFO 10152 --- [LibraryBoxTellers] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-26T12:03:03.954-03:00  INFO 10152 --- [LibraryBoxTellers] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 279 ms. Found 2 JPA repository interfaces.
+2026-12-26T12:03:06.365-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-26T12:03:06.436-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26T12:03:06.438-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-26T12:03:06.957-03:00  INFO 10152 --- [LibraryBoxTellers] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 7093 ms
+2026-12-26T12:03:07.825-03:00  INFO 10152 --- [LibraryBoxTellers] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-26T12:03:08.468-03:00  INFO 10152 --- [LibraryBoxTellers] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-26T12:03:10.360-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-26T12:03:10.486-03:00  INFO 10152 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26T12:03:11.324-03:00  INFO 10152 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@f10d055
+2026-12-26T12:03:11.329-03:00  INFO 10152 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26T12:03:11.745-03:00  INFO 10152 --- [LibraryBoxTellers] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost/LivrosBox]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: LivrosBox/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-26T12:03:18.589-03:00  INFO 10152 --- [LibraryBoxTellers] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-26T12:03:19.032-03:00  INFO 10152 --- [LibraryBoxTellers] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26T12:03:20.536-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-26T12:03:25.602-03:00  WARN 10152 --- [LibraryBoxTellers] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-26T12:03:25.670-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-26T12:03:27.565-03:00  INFO 10152 --- [LibraryBoxTellers] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-26T12:03:27.590-03:00  INFO 10152 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : Started LcRetr0Application in 30.863 seconds (process running for 33.464)
+2026-12-26T12:04:43.828-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26T12:04:43.855-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-26T12:04:43.954-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 96 ms
+2026-12-26T12:08:35.461-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-5] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=c%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:08:35.455-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-6] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=c%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:08:51.744-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-8] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=c%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:09:13.040-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-8] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:09:13.056-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-6] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:09:13.055-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-5] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:09:31.972-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-10] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=java&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:09:36.009-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-10] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 100
+2026-12-26T12:10:17.722-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-4] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=java&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:10:41.497-03:00  INFO 10152 --- [LibraryBoxTellers] [http-nio-8080-exec-4] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 100
+2026-12-26T12:12:37.412-03:00  INFO 10152 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-26T12:12:37.842-03:00  INFO 10152 --- [LibraryBoxTellers] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-26T12:12:38.163-03:00  INFO 10152 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26T12:12:38.572-03:00  INFO 10152 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-26T12:12:39.725-03:00  INFO 10152 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-26T12:15:40.735-03:00  INFO 13296 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : Starting LcRetr0Application using Java 25.0.1 with PID 13296 (C:\Users\lucas\OneDrive\Área de Trabalho\Programação\LibraryBoxTellers\target\classes started by lucas in C:\Users\lucas\OneDrive\Área de Trabalho\Programação\LibraryBoxTellers)
+2026-12-26T12:15:40.746-03:00  INFO 13296 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T12:15:44.263-03:00  INFO 13296 --- [LibraryBoxTellers] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-26T12:15:44.592-03:00  INFO 13296 --- [LibraryBoxTellers] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 293 ms. Found 2 JPA repository interfaces.
+2026-12-26T12:15:46.919-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-26T12:15:46.976-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26T12:15:46.977-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-26T12:15:47.307-03:00  INFO 13296 --- [LibraryBoxTellers] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6204 ms
+2026-12-26T12:15:48.149-03:00  INFO 13296 --- [LibraryBoxTellers] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-26T12:15:49.585-03:00  INFO 13296 --- [LibraryBoxTellers] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-26T12:15:52.093-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-26T12:15:52.225-03:00  INFO 13296 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26T12:15:53.615-03:00  INFO 13296 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2299d903
+2026-12-26T12:15:53.621-03:00  INFO 13296 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26T12:15:54.032-03:00  INFO 13296 --- [LibraryBoxTellers] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost/LivrosBox]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: LivrosBox/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-26T12:16:00.098-03:00  INFO 13296 --- [LibraryBoxTellers] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-26T12:16:00.490-03:00  INFO 13296 --- [LibraryBoxTellers] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26T12:16:01.830-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-26T12:16:07.099-03:00  WARN 13296 --- [LibraryBoxTellers] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-26T12:16:07.179-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-26T12:16:09.329-03:00  INFO 13296 --- [LibraryBoxTellers] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-26T12:16:09.366-03:00  INFO 13296 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : Started LcRetr0Application in 31.167 seconds (process running for 35.365)
+2026-12-26T12:17:11.356-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26T12:17:11.370-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-26T12:17:11.446-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 75 ms
+2026-12-26T12:17:14.578-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-1] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=java&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:17:24.188-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-1] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 100
+2026-12-26T12:17:29.401-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-5] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:17:30.762-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-5] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:17:46.099-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-6] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:17:47.863-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-6] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:18:17.272-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-10] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:18:23.060-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-10] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:18:40.420-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-5] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:18:42.695-03:00  INFO 13296 --- [LibraryBoxTellers] [http-nio-8080-exec-5] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:20:20.250-03:00  INFO 13296 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-26T12:20:22.451-03:00  INFO 13296 --- [LibraryBoxTellers] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-26T12:20:22.832-03:00  INFO 13296 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26T12:20:23.100-03:00  INFO 13296 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-26T12:20:23.247-03:00  INFO 13296 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-26T12:21:48.833-03:00  INFO 12600 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : Starting LcRetr0Application using Java 25.0.1 with PID 12600 (C:\Users\lucas\OneDrive\Área de Trabalho\Programação\LibraryBoxTellers\target\classes started by lucas in C:\Users\lucas\OneDrive\Área de Trabalho\Programação\LibraryBoxTellers)
+2026-12-26T12:21:48.842-03:00  INFO 12600 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T12:21:53.659-03:00  INFO 12600 --- [LibraryBoxTellers] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-26T12:21:53.955-03:00  INFO 12600 --- [LibraryBoxTellers] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 246 ms. Found 2 JPA repository interfaces.
+2026-12-26T12:21:56.935-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-26T12:21:57.208-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26T12:21:57.209-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-26T12:21:57.589-03:00  INFO 12600 --- [LibraryBoxTellers] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 8035 ms
+2026-12-26T12:21:58.877-03:00  INFO 12600 --- [LibraryBoxTellers] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-26T12:22:00.595-03:00  INFO 12600 --- [LibraryBoxTellers] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-26T12:22:02.872-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-26T12:22:03.018-03:00  INFO 12600 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26T12:22:05.328-03:00  INFO 12600 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3fd5d679
+2026-12-26T12:22:05.368-03:00  INFO 12600 --- [LibraryBoxTellers] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26T12:22:05.792-03:00  INFO 12600 --- [LibraryBoxTellers] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost/LivrosBox]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: LivrosBox/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-26T12:22:13.775-03:00  INFO 12600 --- [LibraryBoxTellers] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-26T12:22:14.121-03:00  INFO 12600 --- [LibraryBoxTellers] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26T12:22:15.917-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-26T12:22:26.164-03:00  WARN 12600 --- [LibraryBoxTellers] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-26T12:22:26.872-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-26T12:22:29.399-03:00  INFO 12600 --- [LibraryBoxTellers] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-26T12:22:29.602-03:00  INFO 12600 --- [LibraryBoxTellers] [main] L.LCRetr0.LcRetr0Application             : Started LcRetr0Application in 44.556 seconds (process running for 47.11)
+2026-12-26T12:22:48.142-03:00  INFO 12600 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26T12:22:48.158-03:00  INFO 12600 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-26T12:22:48.362-03:00  INFO 12600 --- [LibraryBoxTellers] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 189 ms
+2026-12-26T12:22:51.745-03:00  INFO 12600 --- [LibraryBoxTellers] [http-nio-8080-exec-1] L.LCRetr0.Client.ChamadaDeApi            : Buscando no Open Library: https://openlibrary.org/search.json?q=C%C3%B3digo+limpo&fields=key,title,author_name,first_publish_year,isbn,cover_i,subject
+2026-12-26T12:23:17.197-03:00  INFO 12600 --- [LibraryBoxTellers] [http-nio-8080-exec-1] L.LCRetr0.Client.ChamadaDeApi            : Total de livros encontrados no Open Library: 8
+2026-12-26T12:25:10.246-03:00  INFO 12600 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-26T12:25:10.412-03:00  INFO 12600 --- [LibraryBoxTellers] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-26T12:25:10.589-03:00  INFO 12600 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26T12:25:10.793-03:00  INFO 12600 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-26T12:25:10.906-03:00  INFO 12600 --- [LibraryBoxTellers] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
