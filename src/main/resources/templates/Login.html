@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+    <link rel="stylesheet" th:href="@{/css/Login.css}" />
+</head>
+<body>
+  <main class="login-grid">
+    <section class="grid-esquerdo" aria-label="Área de login">
+      <form class="card-login" id="login" method="post">
+        <div class="card-login-header">
+          <h1>Entrar</h1>
+          <p>Acesse sua conta para continuar</p>
+        </div>
+
+        <div class="campos-grid">
+          <div class="campo">
+            <label for="usuario">Usuário</label>
+            <input id="usuario" name="usuario" type="text" placeholder="Digite seu usuário" required />
+          </div>
+
+          <div class="campo">
+            <label for="senha">Senha</label>
+            <input id="senha" name="senha" type="password" placeholder="Digite sua senha" required />
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="grid-direito" aria-label="Destaques">
+      <div class="frases-grid">
+        <article class="frase-card">
+          <span class="frase-indice">01</span>
+          <p class="frase-texto">Busque Seus Livros!</p>
+        </article>
+
+        <article class="frase-card">
+          <span class="frase-indice">02</span>
+          <p class="frase-texto">Sua avaliação é importante para nós!</p>
+        </article>
+
+        <article class="frase-card">
+          <span class="frase-indice">03</span>
+          <p class="frase-texto">Nenhuma opinião Importa mais que a sua!</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
