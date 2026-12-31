@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <link rel="stylesheet" th:href="@{/css/Cadastro.css}" />
+</head>
+<body>
+<main class="cadastro-grid">
+    <form class="card-cadastro" th:action="@{/cadastro}" method="post">
+        <div class="card-cadastro-header">
+            <h1>Criar conta</h1>
+            <p>Preencha seus dados para começar</p>
+        </div>
+
+        <div class="campos-grid">
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" placeholder="Digite seu nome" required />
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" placeholder="Digite seu e-mail" required />
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input id="senha" name="senha" type="password" placeholder="Crie uma senha" required />
+            </div>
+
+            <button type="submit" class="btn-cadastrar">CADASTRAR</button>
+        </div>
+
+        <div th:if="${param.error}" class="alerta-error">
+            Não foi possível concluir o cadastro. Verifique os dados.
+        </div>
+
+        <p class="link-login">Já possui conta? <a th:href="@{/login}">Entrar</a></p>
+    </form>
+</main>
+
+<script>
+    setTimeout(() => {
+      document.querySelectorAll(".alerta-error").forEach(alerta => {
+        alerta.style.transition = "opacity 0.4s ease";
+        alerta.style.opacity = "0";
+        setTimeout(() => alerta.remove(), 400);
+      });
+    }, 3000);
+</script>
+</body>
+</html>

@@ -9,5 +9,8 @@ public class AuthController {
             return "Login.html";
         }
 
-
+    @GetMapping("/cadastro")
+    public String cadastro() {
+        return "Cadastro.html";
+    }
 }
