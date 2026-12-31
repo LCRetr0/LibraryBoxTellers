@@ -1,3 +1,4 @@
-logs não estão salvando;
-Atribua com th/thymeleaf logo aos html pra que quando rodem os testes o programa funcione;
-aplicação já está chamando Api;
+TASKs a serem feitas:
+
+- Listar os Melhores 5 Livros do ano
+- Terminar de fazer o Login

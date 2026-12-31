@@ -25,6 +25,18 @@
             <label for="senha">Senha</label>
             <input id="senha" name="senha" type="password" placeholder="Digite sua senha" required />
           </div>
+
+          <div>
+            <button type="submit" class="btn-entrar">ENTRAR</button>
+          </div>
+        </div>
+        <div th:if="$param.error" class="alerta-error">
+          Login ou Senha invalida!
+        </div>
+        <div>
+          <div>
+            <p class="link-cadastro">Não possui conta? <a href="#" >Cadastrar-se</a></p>
+          </div>
         </div>
       </form>
     </section>
@@ -49,4 +61,13 @@
     </section>
   </main>
 </body>
+<script>
+  setTimeout(() => {
+    document.querySelectorAll(".alerta-error").forEach(alerta => {
+      alerta.style.transition = 'opacity 0.4s ease';
+      alerta.style.opacity = '0';
+      setTimeout(() => alerta.remove(), 400);
+    });
+  }, 3000);
+</script>
 </html>
