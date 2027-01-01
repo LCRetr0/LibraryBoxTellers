@@ -101,26 +101,3 @@ public class ChamadaDeApi {
 
 
 
-//    public ChamadaDeApi(LivroRepository repositorio) {
-//        this.repositorio = repositorio;
-//
-//        this.restClient = RestClient.builder().baseUrl("https://www.googleapis.com/books/v1/").build();
-//    }
-
-//    public List<LivroDTO> buscarLivrosDaApiExterna(String termo) {
-//        try {
-//            logger.log(Level.INFO,"Inicializando sistema de chamada de api");
-//
-//            LivroDTO[] livrosApi = this.restClient.get()
-//                    .uri("/volumes?q=" + termo)
-//                    .retrieve()
-//                    .body(LivroDTO[].class);
-//            logger.log(Level.INFO, "Livros buscados com sucesso da API externa!");
-//            return livrosApi != null ? Arrays.asList(livrosApi) : List.of();
-//
-//        } catch (Exception e) {
-//            logger.log(Level.SEVERE, "Erro ao chamar a API: " + e.getMessage(), e);
-//            return List.of();
-//        }
-//    }
-//}

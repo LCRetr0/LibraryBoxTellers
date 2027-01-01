@@ -22,6 +22,7 @@ public class LivroController {
 
     private LivroService livroService;
     private final AvaliacaoRepository avaliacaoRepository;
+
     public LivroController(LivroService livroService, AvaliacaoRepository avaliacaoRepository) {
         this.livroService = livroService;
         this.avaliacaoRepository = avaliacaoRepository;
